@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    /* Base Options */
+    "target": "ES2024",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2024", "ESNext.Array", "ESNext.Collection", "ESNext.Iterator", "dom"],
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "strict": true,
+
+    /* Performance & Output */
+    "outDir": "./dist",
+    "sourceMap": false,
+    "removeComments": true,
+
+    /* Node 24 specifics */
+    "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": true
+  },
+  "compileOnSave": true,
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}

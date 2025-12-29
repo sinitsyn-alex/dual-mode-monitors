@@ -1,0 +1,23 @@
+{
+  "name": "dual-mode-monitors",
+  "version": "1.0.0",
+  "description": "Dual mode 4k monitors in displayspecifications.com",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/app.js",
+    "dev": "concurrently \"tsc -w\" \"nodemon dist/app.js\""
+  },
+  "author": "Aleksandr Sinitsyn",
+  "dependencies": {
+    "puppeteer": "24.34.0",
+    "googleapis": "105.0.0",
+    "@google-cloud/local-auth": "2.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.4",
+    "concurrently": "9.2.1",
+    "nodemon": "3.1.11",
+    "typescript": "5.7.3"
+  }
+}
